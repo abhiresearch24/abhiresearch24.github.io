@@ -1,7 +1,7 @@
 ---
 title: "Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors"
 collection: publications
-category: manuscripts
+category: underreview
 permalink: /publication/powtec-submitted-2026
 redirect_from:
   - /publication/eaai-2026
