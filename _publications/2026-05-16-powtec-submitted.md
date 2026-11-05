@@ -1,10 +1,13 @@
 ---
-title: "Clustering-Guided Surrogate Multiobjective Optimization for Charged Particle Collection: Uncovering Trade-Offs Between Collision Efficiency and Particle Rebound"
+title: "Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors"
 collection: publications
 category: manuscripts
-permalink: /publication/eaai-2026
+permalink: /publication/powtec-submitted-2026
+redirect_from:
+  - /publication/eaai-2026
 date: 2026-05-16
-venue: "Under Review: Engineering Application of Artificial Intelligence"
+venue: "Powder Technology"
+status: "Submitted to"
 authors: "Abhishek Srivastava, Sagar Kandpal, Bahni Ray, Mayank Kumar, Debabrata Dasgupta"
 paperurl: ""
 doi: ""
@@ -22,7 +25,7 @@ keywords:
   - Electrostatic Precipitators
   - Particle Rebound
   - TOPSIS
-citation: "Srivastava, A., Ray, B., & Kumar, M. Clustering-Guided Surrogate-Assisted Multi-Objective Optimization of Charged Particle Collection with Explainable Artificial Intelligence. Under Review."
+citation: "Srivastava, A., Kandpal, S., Ray, B., Kumar, M., & Dasgupta, D. Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors. Submitted to Powder Technology."
 ---
 
 ## Abstract

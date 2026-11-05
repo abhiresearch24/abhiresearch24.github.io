@@ -95,6 +95,6 @@ The proposed framework enables efficient exploration of high-dimensional enginee
 
 ## Related Publications
 
-**Under Review**
+**Submitted to *Powder Technology***
 
-*Clustering-Guided Surrogate-Assisted Multi-Objective Optimization of Electrostatic Particle Collection Systems Using Machine Learning and Explainable AI*
+*Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors*

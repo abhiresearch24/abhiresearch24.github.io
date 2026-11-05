@@ -111,3 +111,11 @@ This project establishes a unified probabilistic framework for solving inverse p
 - Uncertainty Quantification
 - Physics-Informed Machine Learning
 - Trustworthy Artificial Intelligence
+
+---
+
+## Related Publications
+
+**Under review at *Probabilistic Engineering Mechanics***
+
+*Conditioning-dependent variational inference for uncertainty quantification in physics-based inverse problems* — A. Srivastava, A. Hazra, R. Dubaku. [arXiv:2609.25145](https://arxiv.org/abs/2609.25145)

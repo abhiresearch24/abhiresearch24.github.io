@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Dr. Abhishek Srivastava"
 title_separator          : "-"
 name                     : &name "Dr. Abhishek Srivastava"
-description              : &description "Computational Fluid Dynamics| Multiphysics Modelling| Scientific Machine Learning| AI for Science and Engineering| Surrogate Modelling| Expalinable AI| Bayesian Inference| Uncertainity Quantification| Physics Informed Machine Learning"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Computational Fluid Dynamics| Multiphysics Modelling| Scientific Machine Learning| AI for Science and Engineering| Surrogate Modelling| Explainable AI| Bayesian Inference| Uncertainty Quantification| Physics Informed Machine Learning"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://abhiresearch24.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Dr. Abhishek Srivastava"
   pronouns         :  "he/him"  
-  bio              : "Ph.D Indian Institute of Technology, Delhi| AI for Science and Engineering"
+  bio              : "Project Associate, IIT Palakkad | Ph.D., IIT Delhi | AI for Science and Engineering"
   location         : "India"
-  employer         : "Indian Institute of Technology, Delhi"
+  employer         : "Indian Institute of Technology Palakkad"
   uri              :  https://abhiresearch24.github.io/
-  email            : "Abhishek.Srivastava@mech.iitd.ac.in" 
+  email            : "abhiresearch24@gmail.com" 
 
   # Academic websites
   academia         : # URL
