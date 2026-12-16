@@ -75,12 +75,21 @@ My technical expertise spans **computational modeling, scientific machine learni
 - Numerical Computing
 - Object-Oriented Programming
 
+## High-Performance Computing
+
+- SLURM (job arrays, CPU/GPU scheduling, resource tuning)
+- Portable Conda Environments (conda-pack)
+- Multi-Seed Training and Hyperparameter Sweeps
+- GPU Training of PINNs and DeepONets
+- Long-Running, Multi-Chain MCMC (NUTS) with FEM Forward Models
+- FEniCS and PyTorch on Clusters
+
 ## Simulation & Engineering Software
 
 - COMSOL Multiphysics
 - Ansys Fluent
 - OpenFoam
--Fenics
+- FEniCS
 
 ## Machine Learning Libraries & Frameworks
 

@@ -52,6 +52,7 @@ Current research activities include:
 - Comparing deep learning-based posterior estimates with sampling-based Bayesian methods.
 - Investigating uncertainty quantification and posterior covariance estimation.
 - Studying information geometry and Fisher Information Matrix-based characterization of inverse problems.
+- Designing and running large-scale computational studies on a SLURM cluster: multi-seed training sweeps (about 60 models per case) across several PDE benchmarks, and multi-day, multi-chain NUTS sampling with FEM forward models.
 
 ---
 
@@ -120,7 +121,7 @@ Major research contributions included:
 “Analyzing the Impact of Charge Particle Rebound on Spherical Collector Efficiency via Explainable Machine Learning,”  
 *Powder Technology*, **469**, Part 2, 121803, 2025.
 
-### Under Review / Submitted
+### Submitted / Under Revision
 
 **A. Srivastava**, S. Kandpal, B. Ray, M. Kumar, and D. Dasgupta,  
 “Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors.”  
@@ -128,7 +129,7 @@ Major research contributions included:
 
 **A. Srivastava**, A. Hazra, and R. Dubaku,  
 “Conditioning-dependent variational inference for uncertainty quantification in physics-based inverse problems.”  
-*Probabilistic Engineering Mechanics* (under review). [arXiv:2609.25145](https://arxiv.org/abs/2609.25145)
+*Probabilistic Engineering Mechanics* (under revision for resubmission). [arXiv:2609.25145](https://arxiv.org/abs/2609.25145)
 
 ---
 
@@ -226,13 +227,13 @@ Python, NumPy, SciPy, Pandas
 Scikit-learn, LightGBM, Regression, Classification, Clustering, Surrogate Modeling
 
 **Deep Learning & Probabilistic Learning:**  
-TensorFlow, Keras, Variational Autoencoders, Variational Inference
+TensorFlow, Keras, PyTorch, Variational Autoencoders, Variational Inference
 
 **Explainable Artificial Intelligence:**  
 SHAP, Partial Dependence Plots (PDP), Accumulated Local Effects (ALE)
 
 **Bayesian & Uncertainty Quantification:**  
-Bayesian Inference, Bayesian Inverse Problems, MCMC, Variational Inference, Fisher Information Matrix, Posterior Analysis
+Bayesian Inference, Bayesian Inverse Problems, MCMC (Adaptive Metropolis, HMC, NUTS), Variational Inference, Fisher Information Matrix, Posterior Analysis
 
 **Computational Engineering:**  
 Computational Fluid Dynamics, Multiphysics Modeling, Finite Element Modeling, Lagrangian Particle Tracking
@@ -242,6 +243,9 @@ COMSOL Multiphysics, FEniCS
 
 **Optimization:**  
 Genetic Algorithms, NSGA-II, Multi-Objective Optimization
+
+**High-Performance Computing:**  
+SLURM (job arrays, CPU/GPU scheduling, resource tuning), Portable Conda Environments, GPU Training of PINNs and DeepONets, FEniCS and PyTorch on Clusters
 
 **Visualization:**  
 Matplotlib, Plotly

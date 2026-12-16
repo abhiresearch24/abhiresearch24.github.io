@@ -31,7 +31,7 @@
 
     <h2 class="archive__item-title" itemprop="headline">
       {% if post.collection == 'publications' and post.status %}
-        {% if post.status contains 'review' %}{% assign badge_bg = '#1f6feb' %}{% assign badge_text = 'Under review' %}{% else %}{% assign badge_bg = '#d97706' %}{% assign badge_text = 'Submitted' %}{% endif %}
+        {% if post.status contains 'review' %}{% assign badge_bg = '#1f6feb' %}{% assign badge_text = 'Under review' %}{% elsif post.status contains 'revision' %}{% assign badge_bg = '#6f42c1' %}{% assign badge_text = 'Under revision' %}{% else %}{% assign badge_bg = '#d97706' %}{% assign badge_text = 'Submitted' %}{% endif %}
         <span style="display:inline-block;background:{{ badge_bg }};color:#fff;font-size:0.6em;font-weight:600;padding:0.15em 0.6em;border-radius:1em;vertical-align:middle;margin-right:0.4em;">{{ badge_text }}</span>
       {% endif %}
       {% if post.link %}

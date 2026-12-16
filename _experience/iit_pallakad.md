@@ -41,6 +41,7 @@ The research focuses on combining probabilistic inference with deep learning to 
 - Studying the effect of ill-conditioning on posterior inference and learning behavior.
 - Analyzing posterior geometry using the Fisher Information Matrix.
 - Investigating information-theoretic regularization strategies for improving posterior approximation.
+- Designing and running large-scale computational studies on a SLURM cluster: multi-seed training sweeps (about 60 models per case) across several PDE benchmarks, and multi-day, multi-chain NUTS sampling with FEM forward models.
 
 ## Methods
 
@@ -57,6 +58,9 @@ The research focuses on combining probabilistic inference with deep learning to 
 
 - Python
 - TensorFlow
+- PyTorch
+- FEniCS
+- SLURM
 - NumPy
 - SciPy
 - Optuna
