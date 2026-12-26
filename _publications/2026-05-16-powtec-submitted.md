@@ -6,8 +6,8 @@ permalink: /publication/powtec-submitted-2026
 redirect_from:
   - /publication/eaai-2026
 date: 2026-05-16
-venue: "Powder Technology"
-status: "Submitted to"
+venue: "peer-reviewed journal"
+status: "In preparation for submission to a"
 authors: "Abhishek Srivastava, Sagar Kandpal, Bahni Ray, Mayank Kumar, Debabrata Dasgupta"
 paperurl: ""
 doi: ""
@@ -25,7 +25,7 @@ keywords:
   - Electrostatic Precipitators
   - Particle Rebound
   - TOPSIS
-citation: "Srivastava, A., Kandpal, S., Ray, B., Kumar, M., & Dasgupta, D. Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors. Submitted to Powder Technology."
+citation: "Srivastava, A., Kandpal, S., Ray, B., Kumar, M., & Dasgupta, D. Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors. In preparation for journal submission."
 ---
 
 ## Abstract

@@ -121,11 +121,11 @@ Major research contributions included:
 “Analyzing the Impact of Charge Particle Rebound on Spherical Collector Efficiency via Explainable Machine Learning,”  
 *Powder Technology*, **469**, Part 2, 121803, 2025.
 
-### Submitted / Under Revision
+### Under Revision / In Preparation
 
 **A. Srivastava**, S. Kandpal, B. Ray, M. Kumar, and D. Dasgupta,  
 “Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors.”  
-*Powder Technology* (submitted).
+In preparation for journal submission.
 
 **A. Srivastava**, A. Hazra, and R. Dubaku,  
 “Conditioning-dependent variational inference for uncertainty quantification in physics-based inverse problems.”  

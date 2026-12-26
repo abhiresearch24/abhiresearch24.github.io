@@ -95,6 +95,6 @@ The proposed framework enables efficient exploration of high-dimensional enginee
 
 ## Related Publications
 
-**Submitted to *Powder Technology***
+**In preparation for journal submission**
 
 *Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors*
